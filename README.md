@@ -88,7 +88,6 @@ flowchart LR
 ## Pendiente
 
 - Dominio propio.
-- Foto del sabor piña habanero.
 - Promos reales cuando el negocio las lance (hoy están cargadas, pero apagadas).
 
 ## Autor
