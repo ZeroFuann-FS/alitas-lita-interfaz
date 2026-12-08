@@ -1,99 +1,111 @@
-# Alitas Lita · Página de pedidos y panel
+<img src="capturas/portada.jpg" alt="Página de Alitas Lita en laptop y celular, junto al panel de la dueña" width="100%">
 
-Página web de pedidos y panel de administración para **Alitas Lita**, un negocio de alitas y boneless en Misantla, Veracruz, que vende a domicilio por Instagram y WhatsApp. El cliente arma su orden en la página y el pedido le llega a la dueña por WhatsApp ya escrito. Desde el panel, ella maneja el menú, los precios, las promos, los pedidos, los gastos y sus números del mes, sin depender de nadie.
+# Alitas Lita
 
-Lo hice de punta a punta: diseño, programación, base de datos, seguridad, publicación y los manuales para la dueña. **Está en uso:** [alitas-lita.pages.dev](https://alitas-lita.pages.dev)
+Página de pedidos y panel de administración para un negocio de alitas y boneless en Misantla, Veracruz.
 
-![Portada de la página de Alitas Lita](capturas/pagina-portada.jpg)
+[Ver la página en vivo](https://alitas-lita.pages.dev) · [Mi portafolio](https://zerofuann.vercel.app)
 
-> Este repositorio es una vitrina del proyecto y se publica con permiso del negocio. El código fuente está en un repositorio privado.
+Alitas Lita vende por Instagram y WhatsApp, y cada pedido se armaba a mano por mensaje, preguntando qué sabores hay, cuánto cuesta, cuántos antojitos y a dónde se manda. Las ventas y los gastos se anotaban en un Excel aparte.
 
-## El problema
+Lo que hice fue una página donde el cliente arma su pedido solo y luego se manda por WhatsApp ya escrito, así el negocio no pierde el trato directo con su gente. Además le hice un panel a Pao, la dueña, para que ella cambie el menú, los precios y las promos, y vea cuánto vendió y cuánto le quedó sin depender de nadie.
 
-Los pedidos llegaban por mensaje y se iban armando a mano: preguntar qué sabores hay, cuánto cuesta, cuántos antojitos, a qué dirección. Las ventas y los gastos se anotaban en un Excel aparte. El negocio necesitaba algo donde el cliente pidiera solo, sin perder el trato por WhatsApp, y donde la dueña pudiera cambiar el menú y ver cómo le va sin saber de programación.
+Hice el proyecto completo, desde el diseño con los colores y las fotos de la marca hasta la base de datos, la publicación y los manuales para Pao. Hoy ya está en uso.
 
-## Lo que hice
+> Este repositorio es una vitrina y se publica con permiso del negocio. El código está en un repositorio privado.
 
-- **Diseño propio con la identidad de la marca.** Colores de su presentación (naranja `#FF7A00`, negro y madera clara), el logo de la marca y fotos reales de sus platillos. Pasó por varias versiones con la dueña hasta que quedó a su gusto.
-- **Arma tu orden.** Eliges alitas o boneless, tamaño y hasta 2 sabores. El plato cambia en vivo según la salsa y, si eliges dos, se ve mitad y mitad.
-- **Un solo ticket para todo.** Alitas, boneless y antojitos van en el mismo pedido. Los antojitos se piden «con todo» o sin algún ingrediente.
-- **Pedido por WhatsApp.** El mensaje se escribe solo con formato y trae un enlace al ticket del pedido. Funciona distinto en iPhone, Android y computadora para que siempre abra bien.
-- **Abierto o cerrado según su horario real**, con la zona horaria de Misantla. La dueña lo puede cambiar a mano y al otro día vuelve solo al horario.
-- **Promos que se cobran solas.** Precio especial, descuento, 2×1, combo o envío gratis desde cierto monto, con días y fechas. Se crean desde el panel como una frase («Boneless grande a $159») y el ticket aplica el descuento sin códigos.
-- **Panel de la dueña.** Pedidos del día en vivo, ventas a mano (llamada, Instagram, en el local), menú y precios, sabores con su nivel de picor, productos agotados que vuelven solos al otro día, eventos, gastos e historial.
-- **Historial con ganancia.** Ventas entregadas menos gastos por mes, año o fechas, comparación con el periodo anterior, lo más vendido, sabores favoritos y descarga a Excel.
-- **Funciona en celular y en laptop**, tanto la página como el panel.
-- **Manuales para la dueña** en PDF, versión celular y versión laptop, con capturas paso a paso.
+## Así pide el cliente
 
-## Página
+<table>
+<tr>
+<td width="25%"><img src="capturas/cel-sabores.jpg" alt="Elegir dos sabores"></td>
+<td width="25%"><img src="capturas/cel-antojitos.jpg" alt="Sumar antojitos"></td>
+<td width="25%"><img src="capturas/cel-ticket.jpg" alt="Ticket del pedido"></td>
+<td width="25%"><img src="capturas/cel-pedido.jpg" alt="Datos y envío por WhatsApp"></td>
+</tr>
+<tr valign="top">
+<td><b>1. Elige</b><br>Alitas o boneless, el tamaño y hasta dos sabores. El plato cambia con cada salsa y si escoges dos se ve mitad y mitad.</td>
+<td><b>2. Suma antojitos</b><br>Van con todo o sin lo que no te guste, por ejemplo sin cebolla.</td>
+<td><b>3. Revisa el ticket</b><br>Todo cae en el mismo ticket, con el total y las promos ya aplicadas.</td>
+<td><b>4. Manda por WhatsApp</b><br>Pones tu nombre y dirección, y el mensaje se escribe solo. Si te equivocas tienes 5 minutos para corregirlo.</td>
+</tr>
+</table>
 
-### Laptop
+En laptop el ticket se queda a un lado mientras vas bajando.
 
-| Promos | Arma tu orden |
-|---|---|
-| ![Cupones de promos](capturas/pagina-promos.jpg) | ![Armado de la orden con el ticket a un lado](capturas/pagina-orden.jpg) |
-| **Antojitos** | **Terminar el pedido** |
-| ![Lista de antojitos](capturas/pagina-antojitos.jpg) | ![Datos del cliente y envío por WhatsApp](capturas/pagina-pedido.jpg) |
+<img src="capturas/pagina-orden.jpg" alt="Arma tu orden en laptop con el ticket a un lado" width="100%">
 
-![Pie de la página con el WhatsApp del negocio](capturas/pagina-pie.jpg)
+## Lo que Pao cambia, la página lo muestra
 
-### Celular
+Pao entra a su panel desde el celular o la laptop, y lo que cambia ahí se ve al momento en la página.
 
-| Portada | Sabores | Ticket | Antojitos | Pedido |
-|---|---|---|---|---|
-| ![Portada en celular](capturas/cel-portada.jpg) | ![Elegir dos sabores](capturas/cel-sabores.jpg) | ![Ticket del pedido](capturas/cel-ticket.jpg) | ![Antojitos en celular](capturas/cel-antojitos.jpg) | ![Terminar el pedido](capturas/cel-pedido.jpg) |
+<table>
+<tr><th width="50%">En el panel</th><th width="50%">En la página</th></tr>
+<tr>
+<td><img src="capturas/panel-promos.jpg" alt="Promos en el panel"></td>
+<td><img src="capturas/pagina-promos.jpg" alt="Promos como cupones en la página"></td>
+</tr>
+<tr><td colspan="2">Las promos se arman como una frase, por ejemplo “Boneless grande a $159”, y en la página salen como cupón. El ticket cobra el descuento solo, sin códigos.</td></tr>
+<tr>
+<td><img src="capturas/panel-menu.jpg" alt="Menú en el panel"></td>
+<td><img src="capturas/pagina-antojitos.jpg" alt="Antojitos en la página"></td>
+</tr>
+<tr><td colspan="2">Precios, productos nuevos, lo que lleva cada antojito y lo que se agotó hoy, que vuelve solo al otro día.</td></tr>
+</table>
 
-## Panel de administración
+## Su negocio en números
 
-| Inicio de sesión | Inicio |
-|---|---|
-| ![Inicio de sesión del panel](capturas/panel-login.jpg) | ![Inicio con letrero de abierto y pendientes](capturas/panel-inicio.jpg) |
-| **Pedidos de hoy** | **Menú** |
-| ![Pedidos del día para marcar como entregados](capturas/panel-pedidos.jpg) | ![Menú con precios editables](capturas/panel-menu.jpg) |
-| **Sabores** | **Promos** |
-| ![Sabores con nivel de picor](capturas/panel-sabores.jpg) | ![Promos como cupones](capturas/panel-promos.jpg) |
-| **Gastos** | **Historial** |
-| ![Gastos del mes](capturas/panel-gastos.jpg) | ![Historial con ganancia y gráfica](capturas/panel-historial.jpg) |
+Al entrar ve si la página está abierta, cuántos pedidos le faltan por confirmar y qué se agotó. El letrero de abierto sigue su horario solo, pero ella lo puede voltear cuando quiera.
 
-El panel en celular:
+<img src="capturas/panel-inicio.jpg" alt="Inicio del panel" width="100%">
 
-| Inicio | Pedidos | Historial |
-|---|---|---|
-| ![Panel en celular: inicio](capturas/cel-panel-inicio.jpg) | ![Panel en celular: pedidos](capturas/cel-panel-pedidos.jpg) | ![Panel en celular: historial](capturas/cel-panel-historial.jpg) |
+<table>
+<tr>
+<td width="50%"><img src="capturas/panel-pedidos.jpg" alt="Pedidos de hoy"></td>
+<td width="50%"><img src="capturas/panel-historial.jpg" alt="Historial con ganancia"></td>
+</tr>
+<tr valign="top">
+<td><b>Pedidos de hoy</b><br>Los de la página llegan en vivo y ella los marca como entregados o “no se hizo”. Igual puede agregar las ventas que le llegan por llamada o en persona.</td>
+<td><b>Historial</b><br>Ventas menos gastos por mes, año o fechas, lo más vendido, los sabores favoritos y descarga a Excel.</td>
+</tr>
+<tr>
+<td><img src="capturas/panel-gastos.jpg" alt="Gastos del mes"></td>
+<td><img src="capturas/panel-sabores.jpg" alt="Sabores con su picor"></td>
+</tr>
+<tr valign="top">
+<td><b>Gastos</b><br>Lo que compra, a quién y cómo pagó, para que el historial diga cuánto le quedó de verdad.</td>
+<td><b>Sabores</b><br>Cada sabor con su foto, su nivel de picor y si aplica para alitas, boneless o los dos.</td>
+</tr>
+</table>
 
-## Cómo está armado
+Y todo funciona igual en el celular, que es donde más lo usa.
+
+<table>
+<tr>
+<td width="33%"><img src="capturas/cel-panel-inicio.jpg" alt="Panel en celular, inicio"></td>
+<td width="33%"><img src="capturas/cel-panel-pedidos.jpg" alt="Panel en celular, pedidos"></td>
+<td width="33%"><img src="capturas/cel-panel-historial.jpg" alt="Panel en celular, historial"></td>
+</tr>
+</table>
+
+## Por dentro
+
+Está hecho con React 19, TypeScript, Vite y Tailwind CSS 4. Los datos, el login de Pao, las fotos y los pedidos en vivo van en Supabase, y la página se publica en Cloudflare Pages. El diseño es propio, sin librerías de componentes, y el Excel se genera en el navegador.
 
 ```mermaid
 flowchart LR
-    C[Cliente] --> P["Página de pedidos<br/>React + TypeScript"]
-    P -- "pedido" --> DB[("Supabase<br/>Postgres + RLS")]
-    P -- "mensaje con enlace al ticket" --> W[WhatsApp del negocio]
-    D[Dueña] --> A["Panel /admin"]
-    A -- "login" --> AU[Supabase Auth]
-    A -- "menú, promos, gastos" --> DB
-    DB -- "pedidos en vivo" --> A
-    A -- "fotos" --> S[Supabase Storage]
+    C[Cliente] --> P[Página de pedidos]
+    P -- pedido --> DB[(Supabase)]
+    P -- mensaje con su ticket --> W[WhatsApp del negocio]
+    D[Pao] --> A[Panel]
+    A -- menú, promos y gastos --> DB
+    DB -- pedidos en vivo --> A
 ```
 
-**Tecnologías:** React 19, TypeScript estricto, Vite, Tailwind CSS 4, Supabase (Postgres, Auth, Storage y Realtime) y Cloudflare Pages. Diseño propio, sin librerías de componentes. El Excel se genera en el navegador sin librerías.
+Cuidé la seguridad porque se manejan datos de clientes. Solo Pao puede editar el menú o ver los pedidos, los totales se revisan en el servidor y no en el navegador, hay un límite de pedidos para evitar abusos y los datos personales de los pedidos se borran a los 90 días. Además tiene aviso de privacidad y términos conforme a la ley mexicana.
 
-## Seguridad y datos
+---
 
-- Reglas de acceso en la base de datos (RLS): cualquiera puede ver el menú, pero solo la dueña puede editarlo, ver pedidos o subir fotos.
-- Los totales del pedido se validan en el servidor, no se confía en lo que manda el navegador.
-- Límite de pedidos por persona y en general para evitar abusos.
-- El cliente tiene 5 minutos para corregir su pedido. Los enlaces de los tickets caducan y los datos personales se anonimizan a los 90 días.
-- Aviso de privacidad y términos conforme a la ley mexicana, y encabezados de seguridad (CSP y HSTS).
+Hecho por **Jose Juan Juarez Martinez** · [Portafolio](https://zerofuann.vercel.app) · [LinkedIn](https://www.linkedin.com/in/josejuanjuarezmartinez)
 
-## Pendiente
-
-- Dominio propio.
-- Promos reales cuando el negocio las lance (hoy están cargadas, pero apagadas).
-
-## Autor
-
-- **Jose Juan Juarez Martinez**: diseño, desarrollo y publicación · [Portafolio](https://zerofuann.vercel.app) · [LinkedIn](https://www.linkedin.com/in/josejuanjuarezmartinez)
-
-Las capturas usan pedidos, clientes, gastos y promos de ejemplo. La marca, el logo y las fotos son de Alitas Lita y se muestran con su permiso.
-
-© 2026 Jose Juan Juarez Martinez. Todos los derechos reservados.
+<sub>Las capturas usan pedidos, clientes, gastos y promos de ejemplo. La marca, el logo y las fotos son de Alitas Lita y se muestran con su permiso. © 2026 Jose Juan Juarez Martinez. Todos los derechos reservados.</sub>
