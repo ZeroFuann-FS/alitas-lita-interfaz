@@ -1,4 +1,4 @@
-<img src="capturas/portada.jpg" alt="Página de Alitas Lita en laptop y celular, junto al panel de la dueña" width="100%">
+<img src="capturas/portada.jpg?v=2" alt="Página de Alitas Lita en laptop y celular, junto al panel de la dueña" width="100%">
 
 # Alitas Lita
 
